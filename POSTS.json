@@ -1,12 +1,8 @@
-[
-  "https://x.com/lumingeva/status/2133415569605202124",
-  "https://x.com/lumingeva/status/2133415680250913090",
-  "https://x.com/lumingeva/status/2133415784651350313",
-  "https://x.com/lumingeva/status/2133423773059858520"
-]
-
-
-
-
-
-
+{
+  "posts": [
+    "https://x.com/lumingeva/status/2133415569605202124",
+    "https://x.com/lumingeva/status/2133415680250913090",
+    "https://x.com/lumingeva/status/2133415784651350313",
+    "https://x.com/lumingeva/status/2133423773059858520"
+  ]
+}
